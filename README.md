@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:123B4F&height=150&section=header&text=megazorgx&fontSize=54&fontColor=FFFFFF&fontAlignY=42&desc=AI%20Agent%20Builder%20%C2%B7%20Solana%20%C2%B7%20Algorithmic%20Systems&descAlignY=66&descSize=17" width="100%" alt="megazorgx"/>
 
-**I build autonomous agents and exact algorithmic systems — verified, benchmarked, and shipped under competition deadlines.**
+<sub><b>Autonomous agents &amp; exact algorithmic systems</b><br/>verified · benchmarked · shipped under deadline</sub>
 
 <img src="https://img.shields.io/badge/Python-0B1220?style=flat-square&logo=python&logoColor=7EE0C3" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=7EE0C3" alt="TypeScript"/>
