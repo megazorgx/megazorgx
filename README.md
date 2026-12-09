@@ -29,6 +29,7 @@
 
 | Project | Result |
 |---|---|
+| [**solana-token-sentinel**](https://github.com/megazorgx/solana-token-sentinel) | Autonomous due-diligence agent for Solana tokens on live CoinGecko onchain data; transparent risk score, every figure traceable to its source. Long Tail hackathon entry |
 | [**knapsack-blitz-solver**](https://github.com/megazorgx/knapsack-blitz-solver) | Exact 0/1 knapsack for capacities up to 10^18; picks capacity DP, value DP, or meet-in-the-middle per case. 600 random cases matched brute force; ~0.4s on a hidden-test-like suite against 15s of caps |
 | [**shortest-path-blitz**](https://github.com/megazorgx/shortest-path-blitz) | Grouped Dijkstra with early stop for 25k-node / 50k-query graphs; ~0.37s at maximum size, exact beyond 2^53 |
 | [**maze-blitz-solver**](https://github.com/megazorgx/maze-blitz-solver) | Bitset BFS over Python big integers; 64 mazes of 120×120 verified against reference BFS |
